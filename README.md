@@ -183,3 +183,23 @@ GitHub: [@shrutika-shembade](https://github.com/shrutika-shembade)
 ---
 
 ⭐ If you find this project interesting, consider giving it a star!
+
+## 📸 Project Screenshots
+
+### Application Preview
+
+![Page 1](Screenshots/Page1.png)
+
+![Page 2](Screenshots/Page2.png)
+
+![Page 3](Screenshots/Page3.png)
+
+![Page 4](Screenshots/Page4.png)
+
+![Page 5](Screenshots/Page5.png)
+
+![Page 6](Screenshots/Page6.png)
+
+![Page 7](Screenshots/Page7.png)
+
+![Page 8](Screenshots/Page8.png)
