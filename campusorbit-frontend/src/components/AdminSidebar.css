@@ -1,0 +1,381 @@
+/* ==========================================
+   CAMPUSORBIT - PREMIUM ADMIN SIDEBAR
+========================================== */
+
+.admin-sidebar {
+  width: 260px;
+  min-width: 260px;
+  min-height: 100vh;
+
+  background:
+    radial-gradient(circle at 10% 5%, rgba(105, 87, 255, 0.20), transparent 30%),
+    radial-gradient(circle at 100% 80%, rgba(0, 180, 255, 0.10), transparent 30%),
+    linear-gradient(160deg, #101936 0%, #111b3e 50%, #17163d 100%);
+
+  color: #ffffff;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 24px 14px;
+
+  position: relative;
+  overflow: hidden;
+
+  border-right: 1px solid rgba(255, 255, 255, 0.07);
+
+  box-shadow: 8px 0 35px rgba(15, 23, 60, 0.12);
+
+  z-index: 10;
+}
+
+/* Decorative background glow */
+
+.admin-sidebar::before {
+  content: "";
+  position: absolute;
+
+  width: 190px;
+  height: 190px;
+
+  top: 180px;
+  left: -100px;
+
+  background: rgba(124, 92, 255, 0.16);
+  filter: blur(65px);
+  border-radius: 50%;
+
+  pointer-events: none;
+}
+
+.admin-sidebar::after {
+  content: "";
+  position: absolute;
+
+  width: 150px;
+  height: 150px;
+
+  bottom: 50px;
+  right: -90px;
+
+  background: rgba(0, 180, 255, 0.12);
+  filter: blur(60px);
+  border-radius: 50%;
+
+  pointer-events: none;
+}
+
+/* ---------- BRAND ---------- */
+
+.admin-brand {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  padding: 5px 10px 34px;
+
+  position: relative;
+  z-index: 1;
+}
+
+.admin-logo {
+  width: 44px;
+  height: 44px;
+
+  flex-shrink: 0;
+
+  background: linear-gradient(135deg, #8b5cf6, #4f46e5, #2563eb);
+
+  border-radius: 14px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+
+  box-shadow:
+    0 5px 20px rgba(99, 102, 241, 0.40),
+    inset 0 1px 2px rgba(255, 255, 255, 0.25);
+
+  transition: all 0.35s ease;
+}
+
+.admin-logo:hover {
+  transform: rotate(-8deg) scale(1.1);
+
+  box-shadow:
+    0 8px 28px rgba(124, 92, 255, 0.55);
+}
+
+.admin-brand h2 {
+  font-size: 19px;
+  font-weight: 800;
+
+  letter-spacing: -0.5px;
+
+  color: #ffffff;
+
+  margin: 0;
+}
+
+.admin-brand span {
+  display: block;
+
+  color: #a5b4fc;
+
+  font-size: 9px;
+  font-weight: 700;
+
+  letter-spacing: 2px;
+
+  margin-top: 3px;
+}
+
+/* ---------- MENU HEADING ---------- */
+
+.admin-menu-heading {
+  color: #7f8db5;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  letter-spacing: 1.8px;
+
+  padding: 12px 13px;
+
+  margin-bottom: 8px;
+
+  position: relative;
+  z-index: 1;
+}
+
+/* ---------- NAVIGATION ---------- */
+
+.admin-nav {
+  display: flex;
+  flex-direction: column;
+
+  gap: 7px;
+
+  position: relative;
+  z-index: 1;
+}
+
+.admin-nav-link {
+  display: flex;
+  align-items: center;
+
+  gap: 13px;
+
+  padding: 13px 13px;
+
+  border-radius: 12px;
+
+  text-decoration: none;
+
+  color: #aeb9d6;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  position: relative;
+  overflow: hidden;
+
+  border: 1px solid transparent;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/* Hover background effect */
+
+.admin-nav-link::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    100deg,
+    rgba(124, 92, 255, 0.18),
+    rgba(59, 130, 246, 0.10)
+  );
+
+  opacity: 0;
+
+  transition: opacity 0.3s ease;
+
+  border-radius: inherit;
+}
+
+.admin-nav-link:hover {
+  color: #ffffff;
+
+  transform: translateX(5px);
+
+  border-color: rgba(139, 125, 255, 0.16);
+
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+}
+
+.admin-nav-link:hover::before {
+  opacity: 1;
+}
+
+/* Keep text and icons above hover background */
+
+.admin-nav-link > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Active navigation */
+
+.admin-nav-link.active {
+  color: #ffffff;
+
+  background: linear-gradient(
+    110deg,
+    #7654ed 0%,
+    #5b55e8 55%,
+    #4268ed 100%
+  );
+
+  border: 1px solid rgba(255, 255, 255, 0.18);
+
+  box-shadow:
+    0 7px 22px rgba(92, 82, 230, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.20);
+
+  transform: translateX(3px);
+}
+
+.admin-nav-link.active::before {
+  opacity: 0;
+}
+
+.admin-nav-link.active::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  top: 25%;
+  height: 50%;
+  width: 3px;
+
+  background: #ffffff;
+
+  border-radius: 0 5px 5px 0;
+
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+}
+
+.admin-nav-link.active:hover {
+  transform: translateX(5px);
+
+  box-shadow:
+    0 9px 25px rgba(92, 82, 230, 0.48);
+}
+
+/* ---------- FOOTER ---------- */
+
+.admin-sidebar-footer {
+  margin-top: auto;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+
+  padding: 20px 8px 5px;
+
+  position: relative;
+  z-index: 1;
+}
+
+.admin-sidebar-footer button {
+  display: flex;
+  align-items: center;
+
+  gap: 11px;
+
+  width: 100%;
+
+  background: rgba(255, 255, 255, 0.04);
+
+  border: 1px solid transparent;
+
+  border-radius: 10px;
+
+  padding: 11px 12px;
+
+  color: #aeb9d6;
+
+  cursor: pointer;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  transition: all 0.3s ease;
+}
+
+.admin-sidebar-footer button:hover {
+  color: #ff8d9a;
+
+  background: rgba(239, 68, 68, 0.10);
+
+  border-color: rgba(239, 68, 68, 0.15);
+
+  transform: translateX(4px);
+}
+
+.admin-sidebar-footer p {
+  text-align: center;
+
+  color: #657396;
+
+  font-size: 9px;
+
+  margin-top: 22px;
+
+  letter-spacing: 0.5px;
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+@media (max-width: 800px) {
+  .admin-sidebar {
+    width: 210px;
+    min-width: 210px;
+
+    padding: 20px 10px;
+  }
+
+  .admin-brand {
+    padding-bottom: 25px;
+  }
+
+  .admin-brand h2 {
+    font-size: 17px;
+  }
+
+  .admin-nav-link {
+    padding: 12px 10px;
+    gap: 10px;
+    font-size: 11px;
+  }
+}
+
+/* ---------- REDUCED MOTION ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .admin-sidebar *,
+  .admin-sidebar *::before,
+  .admin-sidebar *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}

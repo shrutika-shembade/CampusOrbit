@@ -1,0 +1,714 @@
+/* ==========================================
+   CAMPUSORBIT - PREMIUM STUDENT PORTAL PAGES
+========================================== */
+
+.portal-page {
+    width: 100%;
+    max-width: 1500px;
+    margin: auto;
+    color: #1e293b;
+    animation: portalFadeIn 0.55s ease both;
+}
+
+/* ==========================================
+   PAGE HEADER
+========================================== */
+
+.portal-header {
+    position: relative;
+    overflow: hidden;
+
+    margin-bottom: 27px;
+    padding: 32px;
+
+    border-radius: 20px;
+
+    background:
+        radial-gradient(circle at 90% 10%, rgba(255,255,255,0.16), transparent 25%),
+        linear-gradient(120deg, #111b49, #3730a3 55%, #7139c7);
+
+    box-shadow: 0 12px 32px rgba(49, 46, 129, 0.17);
+}
+
+.portal-header::before {
+    content: "";
+    position: absolute;
+    width: 210px;
+    height: 210px;
+    right: 8%;
+    top: -130px;
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 25px rgba(255,255,255,0.035),
+        0 0 0 55px rgba(255,255,255,0.025);
+    pointer-events: none;
+}
+
+.portal-header h1 {
+    position: relative;
+    z-index: 1;
+
+    font-size: 27px;
+    font-weight: 850;
+    letter-spacing: -0.5px;
+
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.portal-header p {
+    position: relative;
+    z-index: 1;
+
+    color: #dbeafe;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* ==========================================
+   SEARCH BAR
+========================================== */
+
+.portal-search {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+
+    max-width: 450px;
+    padding: 14px 16px;
+
+    background: #ffffff;
+    border: 1.5px solid #e5e7f2;
+    border-radius: 12px;
+
+    margin-bottom: 23px;
+    color: #7c3aed;
+
+    box-shadow: 0 4px 15px rgba(31, 41, 85, 0.035);
+
+    transition: all 0.25s ease;
+}
+
+.portal-search:hover {
+    border-color: #c7c5ff;
+}
+
+.portal-search:focus-within {
+    border-color: #6857e8;
+    box-shadow: 0 0 0 4px rgba(104, 87, 232, 0.1);
+}
+
+.portal-search input {
+    border: none;
+    outline: none;
+    width: 100%;
+
+    font-size: 13px;
+    color: #263252;
+    background: transparent;
+}
+
+.portal-search input::placeholder {
+    color: #a0a8bb;
+}
+
+/* ==========================================
+   PORTAL LAYOUT
+========================================== */
+
+.portal-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.portal-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 21px;
+}
+
+/* ==========================================
+   PORTAL CARDS
+========================================== */
+
+.portal-card {
+    position: relative;
+    overflow: hidden;
+
+    background: #ffffff;
+    border: 1px solid #e8eafa;
+    border-radius: 17px;
+
+    padding: 24px;
+    margin-bottom: 15px;
+
+    box-shadow: 0 5px 20px rgba(31, 41, 85, 0.035);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.portal-grid .portal-card {
+    margin-bottom: 0;
+}
+
+.portal-card:hover {
+    transform: translateY(-4px);
+    border-color: #d4d0ff;
+    box-shadow: 0 13px 30px rgba(79, 70, 229, 0.09);
+}
+
+.portal-card h3 {
+    color: #18234b;
+    font-size: 15px;
+    font-weight: 800;
+    line-height: 1.5;
+    margin: 11px 0;
+}
+
+.portal-card p {
+    color: #75819b;
+    font-size: 12px;
+    line-height: 1.75;
+    margin: 8px 0;
+}
+
+.portal-card p svg {
+    vertical-align: middle;
+    margin-right: 6px;
+    color: #6b5ce7;
+}
+
+.portal-card small {
+    color: #9ba4b8;
+    font-size: 11px;
+}
+
+/* ==========================================
+   TAGS
+========================================== */
+
+.portal-tag {
+    display: inline-block;
+
+    padding: 6px 11px;
+
+    color: #5545d5;
+    background: linear-gradient(135deg, #eeecff, #e7e3ff);
+
+    border: 1px solid #e0dcff;
+    border-radius: 20px;
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+}
+
+/* ==========================================
+   BUTTONS
+========================================== */
+
+.portal-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    background: linear-gradient(110deg, #4338ca, #6845e8, #8243d7);
+
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+
+    padding: 12px 17px;
+    margin-top: 15px;
+
+    font-size: 12px;
+    font-weight: 750;
+
+    cursor: pointer;
+
+    box-shadow: 0 5px 14px rgba(79, 70, 229, 0.18);
+
+    transition: all 0.25s ease;
+}
+
+.portal-button:hover {
+    background: linear-gradient(110deg, #3730a3, #5b35ce);
+    transform: translateY(-3px);
+    box-shadow: 0 9px 20px rgba(79, 70, 229, 0.27);
+}
+
+.portal-button:active {
+    transform: translateY(-1px);
+}
+
+.portal-button.secondary {
+    color: #5545d5;
+    background: #efedff;
+    border: 1px solid #e0dcff;
+    box-shadow: none;
+}
+
+.portal-button.secondary:hover {
+    color: #ffffff;
+    background: linear-gradient(110deg, #5145d8, #7c3aed);
+    border-color: transparent;
+}
+
+/* ==========================================
+   TIMELINE
+========================================== */
+
+.timeline {
+    max-width: 850px;
+}
+
+.timeline-item {
+    display: flex;
+    gap: 16px;
+    position: relative;
+}
+
+.timeline-item:not(:last-child)::before {
+    content: "";
+    position: absolute;
+
+    left: 17px;
+    top: 39px;
+
+    height: calc(100% - 15px);
+    width: 2px;
+
+    background: linear-gradient(to bottom, #9d94f5, #e5e2ff);
+}
+
+.timeline-dot {
+    width: 37px;
+    min-width: 37px;
+    height: 37px;
+
+    border-radius: 50%;
+
+    background: linear-gradient(135deg, #e9e7ff, #dcd7ff);
+    color: #5945d6;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #d8d2ff;
+
+    box-shadow: 0 3px 10px rgba(91, 70, 220, 0.1);
+
+    z-index: 1;
+}
+
+.timeline-item .portal-card {
+    flex: 1;
+}
+
+/* ==========================================
+   ACADEMIC ITEMS AND DEADLINES
+========================================== */
+
+.academic-item,
+.deadline-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.portal-icon {
+    min-width: 46px;
+    height: 46px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #e9edff, #e6e0ff);
+    color: #5b4bd8;
+
+    border-radius: 13px;
+    border: 1px solid #e0dcff;
+
+    transition: transform 0.3s ease;
+}
+
+.academic-item:hover .portal-icon,
+.deadline-row:hover .portal-icon {
+    transform: scale(1.08) rotate(-5deg);
+}
+
+.academic-item > div:last-child,
+.deadline-row > div:nth-child(2) {
+    flex: 1;
+    min-width: 0;
+}
+
+/* ==========================================
+   CALENDAR
+========================================== */
+
+.calendar-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 25px;
+    color: #5145d8;
+}
+
+.calendar-heading h2 {
+    font-size: 20px;
+    font-weight: 850;
+    color: #18234b;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 10px;
+    text-align: center;
+}
+
+.calendar-day-name {
+    color: #7c86a0;
+    font-size: 12px;
+    font-weight: 800;
+    padding: 12px 0;
+}
+
+.calendar-date {
+    padding: 16px 5px;
+
+    border-radius: 10px;
+
+    background: #f7f8fd;
+    border: 1px solid transparent;
+
+    color: #344064;
+    font-size: 13px;
+    font-weight: 600;
+
+    transition: all 0.25s ease;
+}
+
+.calendar-date:hover {
+    background: #eeecff;
+    border-color: #dcd7ff;
+    color: #5145d8;
+    transform: translateY(-2px);
+}
+
+.calendar-date.has-event {
+    background: linear-gradient(135deg, #e6eaff, #e9e2ff);
+    color: #5145d8;
+
+    font-weight: 850;
+    border: 1px solid #c9c3ff;
+
+    box-shadow: 0 3px 10px rgba(91, 70, 220, 0.08);
+}
+
+.calendar-note {
+    margin-top: 20px;
+    font-size: 12px;
+    color: #8993a9;
+    line-height: 1.6;
+}
+
+/* ==========================================
+   DEADLINE FORM
+========================================== */
+
+.deadline-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    background:
+        radial-gradient(circle at 100% 0%, rgba(124, 58, 237, 0.06), transparent 30%),
+        #ffffff;
+
+    padding: 23px;
+
+    border: 1px solid #e8eafa;
+    border-radius: 15px;
+
+    margin-bottom: 23px;
+
+    box-shadow: 0 5px 18px rgba(31, 41, 85, 0.035);
+}
+
+.deadline-form input,
+.profile-fields input {
+    padding: 13px 14px;
+
+    border: 1.5px solid #e2e5f0;
+    border-radius: 10px;
+
+    outline: none;
+
+    font-size: 12px;
+    color: #263252;
+
+    background: #fafbff;
+
+    transition: all 0.25s ease;
+}
+
+.deadline-form input:hover,
+.profile-fields input:hover {
+    border-color: #bdb7f6;
+}
+
+.deadline-form input:focus,
+.profile-fields input:focus {
+    border-color: #6857e8;
+    background: #ffffff;
+
+    box-shadow: 0 0 0 4px rgba(104, 87, 232, 0.1);
+}
+
+.deadline-form .portal-button {
+    margin-top: 0;
+}
+
+/* ==========================================
+   DELETE BUTTON
+========================================== */
+
+.delete-button {
+    background: #fff1f2;
+    color: #e11d48;
+
+    border: 1px solid #ffe0e5;
+    padding: 10px;
+
+    border-radius: 9px;
+
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+.delete-button:hover {
+    background: #e11d48;
+    color: #ffffff;
+
+    border-color: #e11d48;
+
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(225, 29, 72, 0.18);
+}
+
+/* ==========================================
+   EMPTY STATE
+========================================== */
+
+.empty-state {
+    text-align: center;
+
+    padding: 60px 20px;
+
+    color: #818ba4;
+
+    background: linear-gradient(135deg, #fafaff, #f5f5ff);
+
+    border: 1px dashed #d8d4f5;
+    border-radius: 16px;
+}
+
+.empty-state svg {
+    color: #7565e8;
+    margin-bottom: 16px;
+    opacity: 0.85;
+}
+
+.empty-state h3 {
+    color: #344064;
+    margin-bottom: 8px;
+}
+
+/* ==========================================
+   PROFILE
+========================================== */
+
+.profile-card {
+    max-width: 750px;
+    text-align: center;
+
+    margin-left: auto;
+    margin-right: auto;
+
+    padding: 32px;
+}
+
+.profile-avatar {
+    width: 90px;
+    height: 90px;
+
+    margin: 0 auto 17px;
+
+    border-radius: 50%;
+
+    background: linear-gradient(135deg, #dbeafe, #ddd6fe);
+    color: #5145d8;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: 4px solid #ffffff;
+
+    box-shadow:
+        0 0 0 2px #dcd7ff,
+        0 8px 22px rgba(91, 70, 220, 0.15);
+
+    transition: transform 0.3s ease;
+}
+
+.profile-avatar:hover {
+    transform: scale(1.06) rotate(5deg);
+}
+
+.profile-fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 19px;
+    margin-top: 28px;
+
+    text-align: left;
+}
+
+.profile-fields label {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+
+    color: #65708b;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.profile-fields input {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* ==========================================
+   ANIMATIONS
+========================================== */
+
+@keyframes portalFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 1000px) {
+    .portal-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 750px) {
+    .portal-header {
+        padding: 25px;
+    }
+
+    .portal-header h1 {
+        font-size: 23px;
+    }
+
+    .profile-fields {
+        grid-template-columns: 1fr;
+    }
+
+    .deadline-form {
+        flex-direction: column;
+    }
+
+    .deadline-form input,
+    .deadline-form button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .calendar-grid {
+        gap: 5px;
+    }
+
+    .calendar-date {
+        padding: 12px 3px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .portal-header {
+        padding: 21px;
+        border-radius: 15px;
+    }
+
+    .portal-header h1 {
+        font-size: 21px;
+    }
+
+    .portal-card {
+        padding: 18px;
+    }
+
+    .profile-card {
+        padding: 22px 17px;
+    }
+
+    .calendar-heading {
+        margin-bottom: 17px;
+    }
+
+    .calendar-day-name {
+        font-size: 10px;
+    }
+
+    .calendar-date {
+        padding: 10px 2px;
+        font-size: 11px;
+    }
+
+    .timeline-item {
+        gap: 11px;
+    }
+}
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .portal-page,
+    .portal-card,
+    .portal-button,
+    .profile-avatar,
+    .portal-icon {
+        animation: none;
+        transition: none;
+    }
+}
